@@ -30,18 +30,37 @@ void integer_sqrt() {
     (void)root;
 }
 
+void is_palindrome() {
+    std::string text = "level";
+    bool palindrome = true;
+    for (std::size_t i = 0; i < text.size() / 2; ++i) {
+        if (text[i] != text[text.size() - 1 - i]) { palindrome = false; break; }
+    }
+    (void)palindrome;
+}
+
+void half_value() {
+    int x = 85;
+    int half = x / 2;
+    (void)half;
+}
+
 extern "C" int lunar_harbor();
-extern "C" void lunar_canyon();
-extern "C" void brisk_ripple();
-extern "C" void subtle_marble();
+extern "C" void brisk_thorn();
+extern "C" void silver_delta();
+extern "C" void bright_spruce();
+extern "C" void noble_hollow();
 
 int main() {
     count_spaces();
     count_down();
     arithmetic_sum();
     integer_sqrt();
-    lunar_canyon();
-    brisk_ripple();
-    subtle_marble();
+    is_palindrome();
+    half_value();
+    brisk_thorn();
+    silver_delta();
+    bright_spruce();
+    noble_hollow();
     return lunar_harbor();
 }

@@ -39,17 +39,9 @@ void is_palindrome() {
     (void)palindrome;
 }
 
-void half_value() {
-    int x = 85;
-    int half = x / 2;
-    (void)half;
-}
-
 extern "C" int lunar_harbor();
-extern "C" void brisk_thorn();
-extern "C" void silver_delta();
-extern "C" void bright_spruce();
-extern "C" void noble_hollow();
+extern "C" void ivory_lantern();
+extern "C" void calm_fjord();
 
 int main() {
     count_spaces();
@@ -57,10 +49,7 @@ int main() {
     arithmetic_sum();
     integer_sqrt();
     is_palindrome();
-    half_value();
-    brisk_thorn();
-    silver_delta();
-    bright_spruce();
-    noble_hollow();
+    ivory_lantern();
+    calm_fjord();
     return lunar_harbor();
 }
